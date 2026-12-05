@@ -18,7 +18,7 @@
       },
       "filled": false,
       "author_pub_id": "5beC28QAAAAJ:e5wmG9Sq2KIC",
-      "num_citations": 498,
+      "num_citations": 504,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10192488984855624850,11228894725328443805,6717580809669400183",
       "cites_id": [
         "10192488984855624850",
@@ -35,7 +35,7 @@
       },
       "filled": false,
       "author_pub_id": "5beC28QAAAAJ:YsMSGLbcyi4C",
-      "num_citations": 152,
+      "num_citations": 154,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6823231202470438762",
       "cites_id": [
         "6823231202470438762"
@@ -50,7 +50,7 @@
       },
       "filled": false,
       "author_pub_id": "5beC28QAAAAJ:k_IJM867U9cC",
-      "num_citations": 126,
+      "num_citations": 127,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4396096214207765694,15851744611744136459,11874074731755696726,16226033440162125263",
       "cites_id": [
         "4396096214207765694",
@@ -68,7 +68,7 @@
       },
       "filled": false,
       "author_pub_id": "5beC28QAAAAJ:_kc_bZDykSQC",
-      "num_citations": 70,
+      "num_citations": 71,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6380099251194123699,17255897580513683946,4616207208315129454",
       "cites_id": [
         "6380099251194123699",
@@ -184,6 +184,21 @@
         "5914062638732864493"
       ]
     },
+    "5beC28QAAAAJ:2osOgNQ5qMEC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "DMNet: self-comparison driven model for subject-independent seizure detection",
+        "pub_year": "2024"
+      },
+      "filled": false,
+      "author_pub_id": "5beC28QAAAAJ:2osOgNQ5qMEC",
+      "num_citations": 9,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9545442971239148482",
+      "cites_id": [
+        "9545442971239148482"
+      ]
+    },
     "5beC28QAAAAJ:-f6ydRqryjwC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -212,21 +227,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17788932009508729332",
       "cites_id": [
         "17788932009508729332"
-      ]
-    },
-    "5beC28QAAAAJ:2osOgNQ5qMEC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "DMNet: self-comparison driven model for subject-independent seizure detection",
-        "pub_year": "2024"
-      },
-      "filled": false,
-      "author_pub_id": "5beC28QAAAAJ:2osOgNQ5qMEC",
-      "num_citations": 8,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9545442971239148482",
-      "cites_id": [
-        "9545442971239148482"
       ]
     },
     "5beC28QAAAAJ:mB3voiENLucC": {
@@ -286,8 +286,8 @@
       "num_citations": 0
     }
   },
-  "citedby": 1065,
-  "citedby5y": 1065,
+  "citedby": 1076,
+  "citedby5y": 1076,
   "hindex": 10,
   "hindex5y": 10,
   "i10index": 11,
@@ -295,7 +295,7 @@
   "cites_per_year": {
     "2024": 41,
     "2025": 289,
-    "2026": 729
+    "2026": 740
   },
   "name": "Daoze ZHANG",
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=5beC28QAAAAJ&citpid=2",
@@ -308,5 +308,5 @@
   ],
   "email_domain": "@zju.edu.cn",
   "homepage": "https://daozezhang.github.io/",
-  "updated": "2026-12-04 17:00:42.991155"
+  "updated": "2026-12-05 18:06:11.674366"
 }
