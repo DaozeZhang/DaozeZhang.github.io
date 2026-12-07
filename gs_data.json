@@ -18,7 +18,7 @@
       },
       "filled": false,
       "author_pub_id": "5beC28QAAAAJ:e5wmG9Sq2KIC",
-      "num_citations": 504,
+      "num_citations": 506,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10192488984855624850,11228894725328443805,6717580809669400183",
       "cites_id": [
         "10192488984855624850",
@@ -184,6 +184,21 @@
         "5914062638732864493"
       ]
     },
+    "5beC28QAAAAJ:-f6ydRqryjwC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Moon2. 0: Dynamic modality-balanced multimodal representation learning for e-commerce product understanding",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "5beC28QAAAAJ:-f6ydRqryjwC",
+      "num_citations": 9,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7030620365892355248",
+      "cites_id": [
+        "7030620365892355248"
+      ]
+    },
     "5beC28QAAAAJ:2osOgNQ5qMEC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -197,21 +212,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9545442971239148482",
       "cites_id": [
         "9545442971239148482"
-      ]
-    },
-    "5beC28QAAAAJ:-f6ydRqryjwC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Moon2. 0: Dynamic modality-balanced multimodal representation learning for e-commerce product understanding",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "5beC28QAAAAJ:-f6ydRqryjwC",
-      "num_citations": 8,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7030620365892355248",
-      "cites_id": [
-        "7030620365892355248"
       ]
     },
     "5beC28QAAAAJ:hFOr9nPyWt4C": {
@@ -286,8 +286,8 @@
       "num_citations": 0
     }
   },
-  "citedby": 1076,
-  "citedby5y": 1076,
+  "citedby": 1079,
+  "citedby5y": 1079,
   "hindex": 10,
   "hindex5y": 10,
   "i10index": 11,
@@ -295,7 +295,7 @@
   "cites_per_year": {
     "2024": 41,
     "2025": 289,
-    "2026": 740
+    "2026": 743
   },
   "name": "Daoze ZHANG",
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=5beC28QAAAAJ&citpid=2",
@@ -308,5 +308,5 @@
   ],
   "email_domain": "@zju.edu.cn",
   "homepage": "https://daozezhang.github.io/",
-  "updated": "2026-12-06 17:01:28.123788"
+  "updated": "2026-12-07 17:00:48.730657"
 }
