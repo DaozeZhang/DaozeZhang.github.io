@@ -18,7 +18,7 @@
       },
       "filled": false,
       "author_pub_id": "5beC28QAAAAJ:e5wmG9Sq2KIC",
-      "num_citations": 506,
+      "num_citations": 509,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10192488984855624850,11228894725328443805,6717580809669400183",
       "cites_id": [
         "10192488984855624850",
@@ -286,8 +286,8 @@
       "num_citations": 0
     }
   },
-  "citedby": 1079,
-  "citedby5y": 1079,
+  "citedby": 1082,
+  "citedby5y": 1082,
   "hindex": 10,
   "hindex5y": 10,
   "i10index": 11,
@@ -295,7 +295,7 @@
   "cites_per_year": {
     "2024": 41,
     "2025": 289,
-    "2026": 743
+    "2026": 746
   },
   "name": "Daoze ZHANG",
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=5beC28QAAAAJ&citpid=2",
@@ -308,5 +308,5 @@
   ],
   "email_domain": "@zju.edu.cn",
   "homepage": "https://daozezhang.github.io/",
-  "updated": "2026-12-07 17:00:48.730657"
+  "updated": "2026-12-08 17:01:11.624676"
 }
