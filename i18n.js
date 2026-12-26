@@ -11,9 +11,9 @@ const dict = {
     "Misc": "<b>其他</b>",
     "College": "浙江大学 计算机科学与技术学院",
 
-    "Hello": "您好，我叫张道泽，目前正在<a href='https://www.zju.edu.cn/english/'>浙江大学</a>攻读硕士学位，" + 
-        "有幸在<a href='http://yangy.org/'>杨洋</a>教授的指导下于AINet实验室开展研究。" + 
-        "我的研究兴趣包括深度学习和数据挖掘在医疗保健领域以及时间序列分析中的应用。此外，我还在积极探索大语言模型和多模态语言模型领域的前沿技术。" + 
+    "Hello": "您好，我叫张道泽，于<a href='https://www.zju.edu.cn/english/'>浙江大学</a>获得学术型硕士学位，" + 
+        "在校期间有幸在<a href='http://yangy.org/'>杨洋</a>教授的指导下于AINet实验室开展研究。目前我在腾讯微信从事多模态基座模型研究。" + 
+        "我的研究兴趣主要包括多模态内容理解与大语言模型，以及深度学习和数据挖掘在医疗健康与时间序列分析中的应用。" + 
         "我已经在诸如NeurIPS、ACL、CVPR、KDD、AAAI、MM、WSDM等AI国际顶会上发表多篇论文" + 
         " <a href='https://scholar.google.com/citations?user=5beC28QAAAAJ' target='_blank'>" + 
         "<img alt='Google Scholar Citations' src='https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/DaozeZhang/DaozeZhang.github.io/google-scholar-stats/gs_data_shieldsio.json&logo=google-scholar&style=flat&labelColor=f0f0f0&color=8fb9ef'/></a>" + 
@@ -34,7 +34,7 @@ const dict = {
 
     "timeline1": "<div class='timeline-date'> 2019年9月 </div> <div class='timeline-title'> 录取 </div> <div class='timeline-desc'> 被浙江大学<a href='http://ckc.zju.edu.cn/ckcen/'>竺可桢学院</a>求是科学班（物理）录取 </div>",
     "timeline2": "<div class='timeline-date'> 2020年9月 </div> <div class='timeline-title'> 转专业 </div> <div class='timeline-desc'> 被浙江大学<a href='http://www.cs.zju.edu.cn/csen/'>计算机学院</a>计算机科学与技术专业录取 </div>",
-    "timeline3": "<div class='timeline-date'> 2021年7月 </div> <div class='timeline-title'> 荣誉 </div> <div class='timeline-desc'> 浙江省政府奖学金 </div> <div class='timeline-desc'> 浙江大学一等学业奖学金 </div> <div class='timeline-desc'> 陈天洲教育基金优秀学生奖学金 </div>",
+    "timeline3": "<div class='timeline-date'> 2021年7月 </div> <div class='timeline-title'> 荣誉 </div> <div class='timeline-desc'> 浙江省政府奖学金 </div> <div class='timeline-desc'> 浙江大学一等学业奖学金 </div>",
     "timeline5": "<div class='timeline-date'> 2023年7月 </div> <div class='timeline-title'> 荣誉 </div> <div class='timeline-desc'> 浙江省优秀本科毕业生 </div> <div class='timeline-desc'> 浙江大学优秀本科毕业生 </div>",
     "timeline6": "<div class='timeline-date'> 2023年9月 </div> <div class='timeline-title'> 研究 </div> <div class='timeline-desc'> <b>1篇论文</b>被NeurIPS 2023接收 (<b>第一作者</b>) </div> <div class='timeline-desc'> <b>1篇论文</b>被NeurIPS 2023接收 (<b>共同第一作者</b>) </div>",
     "timeline7": "<div class='timeline-date'> 2024年5月 </div> <div class='timeline-title'> 研究 </div> <div class='timeline-desc'> <b>1篇论文</b>被SIGKDD 2024接收 (<b>第一作者</b>) </div> <div class='timeline-desc'> <b>1篇论文</b>挂在arXiv (<b>第二作者</b>) </div>",
@@ -91,8 +91,8 @@ const dict = {
     "Misc": "<b>Misc</b>",
     "College": "College of Computer Science, ZJU",
 
-    "Hello": "Hello, my name is Daoze Zhang and I am currently pursuing a Master's degree in <a href='https://www.zju.edu.cn/english/'>Zhejiang University</a>, fortunately advised by <a href='http://yangy.org/'>Prof. Yang Yang</a> in AINet Lab. " + 
-        "My research interests include deep learning and data mining in the healthcare field and for time series analysis. Additionally, I am actively exploring more cutting-edge technologies in the field of large language models and multimodal language models. " + 
+    "Hello": "Hello, my name is Daoze Zhang. I received my Academic Master's degree from <a href='https://www.zju.edu.cn/english/'>Zhejiang University</a>, where I was fortunately advised by <a href='http://yangy.org/'>Prof. Yang Yang</a> in AINet Lab. Now I am conducting research on multimodal foundation models at WeChat, Tencent. " + 
+        "My research interests include multimodal content understanding and large language models, as well as applications of deep learning and data mining in healthcare and time series analysis. " + 
         "I have published several papers" + 
         " <a href='https://scholar.google.com/citations?user=5beC28QAAAAJ' target='_blank'>" + 
         "<img alt='Google Scholar Citations' src='https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/DaozeZhang/DaozeZhang.github.io/google-scholar-stats/gs_data_shieldsio.json&logo=google-scholar&style=flat&labelColor=f0f0f0&color=8fb9ef'/></a>" + 
@@ -114,7 +114,7 @@ const dict = {
 
     "timeline1": "<div class='timeline-date'> Sept. 2019 </div> <div class='timeline-title'> Admission </div> <div class='timeline-desc'> Admitted to the Qiushi Science Class (Physics) at <a href='http://ckc.zju.edu.cn/ckcen/'>Chu Kochen Honors College</a>, ZJU </div>",
     "timeline2": "<div class='timeline-date'> Sept. 2020 </div> <div class='timeline-title'> Admission </div> <div class='timeline-desc'> Admitted to the <a href='http://www.cs.zju.edu.cn/csen/'>Computer Science</a> major at ZJU </div>",
-    "timeline3": "<div class='timeline-date'> Jul. 2021 </div> <div class='timeline-title'> Awards </div> <div class='timeline-desc'> Zhejiang Provincial Government Scholarship </div> <div class='timeline-desc'> First-class Scholarship of ZJU </div> <div class='timeline-desc'> Outstanding Student Scholarship of CTZ Edu Fdn </div>",
+    "timeline3": "<div class='timeline-date'> Jul. 2021 </div> <div class='timeline-title'> Awards </div> <div class='timeline-desc'> Zhejiang Provincial Government Scholarship </div> <div class='timeline-desc'> First-class Scholarship of ZJU </div>",
     "timeline5": "<div class='timeline-date'> Jul. 2023 </div> <div class='timeline-title'> Awards </div> <div class='timeline-desc'> Outstanding Undergraduate Graduate of Zhejiang Province </div> <div class='timeline-desc'> Outstanding Undergraduate Graduate of ZJU </div>",
     "timeline6": "<div class='timeline-date'> Sept. 2023 </div> <div class='timeline-title'> Research </div> <div class='timeline-desc'> <b>1 paper</b> accepted by NeurIPS 2023 (<b>first author</b>) </div> <div class='timeline-desc'> <b>1 paper</b> accepted by NeurIPS 2023 (<b>co-first author</b>) </div>",
     "timeline7": "<div class='timeline-date'> May 2024 </div> <div class='timeline-title'> Research </div> <div class='timeline-desc'> <b>1 paper</b> accepted by SIGKDD 2024 (<b>first author</b>) </div> <div class='timeline-desc'> <b>1 paper</b> posted on arXiv preprint (<b>second author</b>) </div>",
