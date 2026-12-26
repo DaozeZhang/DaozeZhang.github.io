@@ -14,7 +14,7 @@ const dict = {
     "Hello": "您好，我叫张道泽，目前正在<a href='https://www.zju.edu.cn/english/'>浙江大学</a>攻读硕士学位，" + 
         "有幸在<a href='http://yangy.org/'>杨洋</a>教授的指导下于AINet实验室开展研究。" + 
         "我的研究兴趣包括深度学习和数据挖掘在医疗保健领域以及时间序列分析中的应用。此外，我还在积极探索大语言模型和多模态语言模型领域的前沿技术。" + 
-        "我已经在诸如NeurIPS、ACL、CVPR和KDD的AI国际顶会上发表多篇论文" + 
+        "我已经在诸如NeurIPS、ACL、CVPR、KDD、AAAI、MM、WSDM等AI国际顶会上发表多篇论文" + 
         " <a href='https://scholar.google.com/citations?user=5beC28QAAAAJ' target='_blank'>" + 
         "<img alt='Google Scholar Citations' src='https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/DaozeZhang/DaozeZhang.github.io/google-scholar-stats/gs_data_shieldsio.json&logo=google-scholar&style=flat&labelColor=f0f0f0&color=8fb9ef'/></a>" + 
         "。如果您正在寻找任何形式的学术合作，欢迎您随时与我联系。" + 
@@ -39,8 +39,10 @@ const dict = {
     "timeline6": "<div class='timeline-date'> 2023年9月 </div> <div class='timeline-title'> 研究 </div> <div class='timeline-desc'> <b>1篇论文</b>被NeurIPS 2023接收 (<b>第一作者</b>) </div> <div class='timeline-desc'> <b>1篇论文</b>被NeurIPS 2023接收 (<b>共同第一作者</b>) </div>",
     "timeline7": "<div class='timeline-date'> 2024年5月 </div> <div class='timeline-title'> 研究 </div> <div class='timeline-desc'> <b>1篇论文</b>被SIGKDD 2024接收 (<b>第一作者</b>) </div> <div class='timeline-desc'> <b>1篇论文</b>挂在arXiv (<b>第二作者</b>) </div>",
     "timeline8": "<div class='timeline-date'> 2024年10月 </div> <div class='timeline-title'> 荣誉 </div> <div class='timeline-desc'> 以人工智能研究所硕士第一名获得国家奖学金 </div>",
-    "timeline9": "<div class='timeline-date'> 2025年5月 </div> <div class='timeline-title'> 研究 </div> <div class='timeline-desc'> <b>1篇论文</b>被ACL 2025接收 (<b>第一作者</b>) </div> <div class='timeline-desc'> <b>1篇论文 (SWIFT) </b>发表在AAAI 2025</div> <div class='timeline-desc'> 现在SWIFT已经获得了超过12,000 stars⭐️！ </div>",
-    "timeline10": "<div class='timeline-date'> 2026年2月 </div> <div class='timeline-title'> 研究 </div> <div class='timeline-desc'> <b>1篇论文</b>发表在WSDM 2025 (<b>第一作者</b>) <div class='timeline-desc'> <b>1篇论文</b>被CVPR 2026接收 (<b>共同第一作者</b>) </div>",
+    "timeline9": "<div class='timeline-date'> 2025年5月 </div> <div class='timeline-title'> 研究 </div> <div class='timeline-desc'> <b>1篇论文</b>被ACL 2025接收 (<b>第一作者</b>) </div> <div class='timeline-desc'> <b>1篇论文 (SWIFT) </b>发表在AAAI 2025</div> <div class='timeline-desc'> 现在SWIFT在GitHub上已经获得了 <a href='https://github.com/modelscope/ms-swift' target='_blank' rel='noopener'><img class='timeline-badge' alt='GitHub stars' src='https://img.shields.io/github/stars/modelscope/ms-swift?style=social'></a> ！ </div>",
+    "timeline11": "<div class='timeline-date'> 2026年11月 </div> <div class='timeline-title'> 研究 </div> <div class='timeline-desc'> <b>WeMM-Video技术报告</b>发布 (<b>核心贡献者</b>) </div>",
+    "timeline_2607": "<div class='timeline-date'> 2026年7月 </div> <div class='timeline-title'> 研究 </div> <div class='timeline-desc'> <b>1篇论文</b>被ACM MM 2026接收 (<b>共同第一作者</b>) </div>",
+    "timeline10": "<div class='timeline-date'> 2026年2月 </div> <div class='timeline-title'> 研究 </div> <div class='timeline-desc'> <b>1篇论文</b>发表在WSDM 2026 (<b>第一作者</b>) </div> <div class='timeline-desc'> <b>1篇论文</b>被CVPR 2026接收 (<b>共同第一作者</b>) </div>",
     
 
     "Selected Honors": "主要荣誉",
@@ -74,6 +76,8 @@ const dict = {
     "CS 211C0010": "朋辈辅学导师：<i>面向对象程序设计 (CS 211C0010)</i>，与<a href='https://person.zju.edu.cn/0015060'>许威威</a>教授，2021年",
     "CS 211G0280": "朋辈辅学导师：<i>C语言程序设计基础 (CS 211G0280)</i>，2020年",
 
+    "tag_zh": "中文",
+
     "life": "生活中，我热爱历史🏺、地理🌎和古典音乐🎼，也学习过篆刻、国画等传统艺术🎨。13岁时，我有幸获得在美国举办的和平杯青少年书画大赛金奖🥇。",
     "student_union": "在竺可桢学院学生会工作的两年，我担任过文艺部副部长的职务。期间，我爱上了组织和策划一切与活动和表演相关的事务🌟。和团队成员一起，我负责组织了多次歌手大赛、新年晚会、毕业晚会等大型文艺活动。",
     "video_clip": "此外，我有幸担任过浙江大学英文版《后浪》的视频剪辑🎬工作，该作品获得了包括<a href='https://zj.zjol.com.cn/news.html?id=1442314'>浙江新闻</a>、<a href='https://www.thehour.cn/news/368090.html'>钱江晚报</a>、<a href='https://mp.weixin.qq.com/s?__biz=MzAxNjA1NTgzOA==&mid=2651352704&idx=2&sn=4bde99994165e5c8858d086eb12e3a7e&chksm=800665f1b771ece7f3a2e32f0d9fd94c896bb831c227e2aef7f2b0c67d10ecdd60e6cca0ae7f&scene=27'>外语教学与研究出版社</a>、新浪、搜狐等多家媒体和机构的认可与推广。<a href='https://www.bilibili.com/video/BV18Z4y1s7JK/?vd_source=bcb72b08d031075a66a8b31572c0c798'><img src='https://img.shields.io/badge/dynamic/json?label=views&style=social&logo=bilibili&query=$.data.stat.view&url=https://api.bilibili.com/x/web-interface/view?bvid=BV18Z4y1s7JK' alt='bilibili'> </a>",
@@ -92,7 +96,7 @@ const dict = {
         "I have published several papers" + 
         " <a href='https://scholar.google.com/citations?user=5beC28QAAAAJ' target='_blank'>" + 
         "<img alt='Google Scholar Citations' src='https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/DaozeZhang/DaozeZhang.github.io/google-scholar-stats/gs_data_shieldsio.json&logo=google-scholar&style=flat&labelColor=f0f0f0&color=8fb9ef'/></a>" + 
-        " at the top international AI conferences such as NeurIPS, ACL, CVPR and KDD. " + 
+        " at the top international AI conferences such as NeurIPS, ACL, CVPR, KDD, AAAI, MM, WSDM and so on. " + 
         "If you are looking for any form of academic cooperation, please feel free to touch me. " + 
         "Furthermore, I am also passionate about sharing. On RedNote, I write about my experiences and reflections on learning, research, and job hunting, hoping to share my experiences and insights freely and help more friends feel more confident about their own paths.",
     "Research": "Research Topics",
@@ -115,7 +119,9 @@ const dict = {
     "timeline6": "<div class='timeline-date'> Sept. 2023 </div> <div class='timeline-title'> Research </div> <div class='timeline-desc'> <b>1 paper</b> accepted by NeurIPS 2023 (<b>first author</b>) </div> <div class='timeline-desc'> <b>1 paper</b> accepted by NeurIPS 2023 (<b>co-first author</b>) </div>",
     "timeline7": "<div class='timeline-date'> May 2024 </div> <div class='timeline-title'> Research </div> <div class='timeline-desc'> <b>1 paper</b> accepted by SIGKDD 2024 (<b>first author</b>) </div> <div class='timeline-desc'> <b>1 paper</b> posted on arXiv preprint (<b>second author</b>) </div>",
     "timeline8": "<div class='timeline-date'> Oct. 2024 </div> <div class='timeline-title'> Awards </div> <div class='timeline-desc'> National Scholarship </div> <div class='timeline-desc'> as 1st place among Masters of the AI Institute </div>",
-    "timeline9": "<div class='timeline-date'> May 2025 </div> <div class='timeline-title'> Research </div> <div class='timeline-desc'> <b>1 paper</b> accepted by ACL 2025 (<b>first author</b>) </div> <div class='timeline-desc'> <b>1 paper (SWIFT)</b> published by AAAI 2025 </div> <div class='timeline-desc'> Now SWIFT has <b>over 12,000</b> stars⭐️! </div>",
+    "timeline9": "<div class='timeline-date'> May 2025 </div> <div class='timeline-title'> Research </div> <div class='timeline-desc'> <b>1 paper</b> accepted by ACL 2025 (<b>first author</b>) </div> <div class='timeline-desc'> <b>1 paper (SWIFT)</b> published by AAAI 2025 </div> <div class='timeline-desc'> Now SWIFT has <a href='https://github.com/modelscope/ms-swift' target='_blank' rel='noopener'><img class='timeline-badge' alt='GitHub stars' src='https://img.shields.io/github/stars/modelscope/ms-swift?style=social'></a> on GitHub! </div>",
+    "timeline11": "<div class='timeline-date'> Nov. 2026 </div> <div class='timeline-title'> Research </div> <div class='timeline-desc'> <b>The technical report of WeMM-Video</b> released (<b>core contributor</b>) </div>",
+    "timeline_2607": "<div class='timeline-date'> Jul. 2026 </div> <div class='timeline-title'> Research </div> <div class='timeline-desc'> <b>1 paper</b> accepted by ACM MM 2026 (<b>co-first author</b>) </div>",
     "timeline10": "<div class='timeline-date'> Feb. 2026 </div> <div class='timeline-title'> Research </div> <div class='timeline-desc'> <b>1 paper</b> published by WSDM 2026 (<b>first author</b>) </div> <div class='timeline-desc'> <b>1 paper</b> accepted by CVPR 2026 (<b>co-first author</b>) </div>",
 
     "Selected Honors": "Selected Honors",
@@ -149,6 +155,8 @@ const dict = {
     "CS 211C0010": "Peer Tutoring: <i>Object-oriented Programming (CS 211C0010)</i>, with <a href='https://person.zju.edu.cn/0015060'>Prof. Weiwei Xu</a>, 2021",
     "CS 211G0280": "Peer Tutoring: <i>Fundamentals of C Programming (CS 211G0280)</i>, 2020",
     
+    "tag_zh": "Blog",
+
     "life": "In life, I have a passion for history🏺, geography🌎, and classical music🎼. I have also studied traditional arts such as seal carving and Chinese painting🎨. At the age of 13, I was honored to receive the gold medal🥇 in the Peace Cup Youth Painting and Calligraphy Competition held in the United States.",
     "student_union": "During my two years as a member and deputy minister of the Arts Department in CKC Honors College Student Union, I fell in love with organizing and managing everything related to events and performances🌟. Together with the team members, I was responsible for organizing multiple singing competitions, New Year's ceremonies, and graduation ceremonies. ",
     "video_clip": "Furthermore, I have had the opportunity to take on the role of video editing🎬 for the <i>ZJU English version of 'The Wave'</i>, which garnered recognition and promotion from various institutions including <a href='https://zj.zjol.com.cn/news.html?id=1442314'>Zhejiang News</a>, <a href='https://www.thehour.cn/news/368090.html'>Qianjiang Evening News</a>, <a href='https://mp.weixin.qq.com/s?__biz=MzAxNjA1NTgzOA==&mid=2651352704&idx=2&sn=4bde99994165e5c8858d086eb12e3a7e&chksm=800665f1b771ece7f3a2e32f0d9fd94c896bb831c227e2aef7f2b0c67d10ecdd60e6cca0ae7f&scene=27'>Foreign Language Research Press</a>, Sina, Sohu, and more. <a href='https://www.bilibili.com/video/BV18Z4y1s7JK/?vd_source=bcb72b08d031075a66a8b31572c0c798'> <img src='https://img.shields.io/badge/dynamic/json?label=views&style=social&logo=bilibili&query=$.data.stat.view&url=https://api.bilibili.com/x/web-interface/view?bvid=BV18Z4y1s7JK' alt='bilibili'> </a>",
