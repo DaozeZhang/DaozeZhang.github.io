@@ -18,7 +18,7 @@
       },
       "filled": false,
       "author_pub_id": "5beC28QAAAAJ:e5wmG9Sq2KIC",
-      "num_citations": 540,
+      "num_citations": 542,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10192488984855624850,11228894725328443805,6717580809669400183",
       "cites_id": [
         "10192488984855624850",
@@ -35,7 +35,7 @@
       },
       "filled": false,
       "author_pub_id": "5beC28QAAAAJ:O3NaXMp0MMsC",
-      "num_citations": 161,
+      "num_citations": 160,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6823231202470438762",
       "cites_id": [
         "6823231202470438762"
@@ -148,7 +148,7 @@
       },
       "filled": false,
       "author_pub_id": "5beC28QAAAAJ:qUcmZB5y_30C",
-      "num_citations": 17,
+      "num_citations": 18,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3970783334455026452",
       "cites_id": [
         "3970783334455026452"
@@ -169,6 +169,21 @@
         "16925062601732241523"
       ]
     },
+    "5beC28QAAAAJ:-f6ydRqryjwC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Moon2. 0: Dynamic modality-balanced multimodal representation learning for e-commerce product understanding",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "5beC28QAAAAJ:-f6ydRqryjwC",
+      "num_citations": 10,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7030620365892355248",
+      "cites_id": [
+        "7030620365892355248"
+      ]
+    },
     "5beC28QAAAAJ:hC7cP41nSMkC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -182,21 +197,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5914062638732864493",
       "cites_id": [
         "5914062638732864493"
-      ]
-    },
-    "5beC28QAAAAJ:-f6ydRqryjwC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Moon2. 0: Dynamic modality-balanced multimodal representation learning for e-commerce product understanding",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "author_pub_id": "5beC28QAAAAJ:-f6ydRqryjwC",
-      "num_citations": 9,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7030620365892355248",
-      "cites_id": [
-        "7030620365892355248"
       ]
     },
     "5beC28QAAAAJ:hFOr9nPyWt4C": {
@@ -238,7 +238,7 @@
       },
       "filled": false,
       "author_pub_id": "5beC28QAAAAJ:mB3voiENLucC",
-      "num_citations": 5,
+      "num_citations": 6,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6736666703799299370",
       "cites_id": [
         "6736666703799299370"
@@ -290,16 +290,16 @@
       ]
     }
   },
-  "citedby": 1135,
-  "citedby5y": 1135,
+  "citedby": 1139,
+  "citedby5y": 1139,
   "hindex": 10,
   "hindex5y": 10,
-  "i10index": 11,
-  "i10index5y": 11,
+  "i10index": 12,
+  "i10index5y": 12,
   "cites_per_year": {
     "2024": 41,
     "2025": 285,
-    "2026": 797
+    "2026": 801
   },
   "name": "Daoze ZHANG",
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=5beC28QAAAAJ&citpid=2",
@@ -311,5 +311,5 @@
   ],
   "email_domain": "@zju.edu.cn",
   "homepage": "https://daozezhang.github.io/",
-  "updated": "2026-12-27 21:11:06.201193"
+  "updated": "2026-12-28 17:00:40.308960"
 }
