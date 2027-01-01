@@ -26,21 +26,6 @@
         "6717580809669400183"
       ]
     },
-    "5beC28QAAAAJ:O3NaXMp0MMsC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Brant: Foundation model for intracranial neural signal",
-        "pub_year": "2023"
-      },
-      "filled": false,
-      "author_pub_id": "5beC28QAAAAJ:O3NaXMp0MMsC",
-      "num_citations": 161,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6823231202470438762",
-      "cites_id": [
-        "6823231202470438762"
-      ]
-    },
     "5beC28QAAAAJ:k_IJM867U9cC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -244,6 +229,21 @@
         "6736666703799299370"
       ]
     },
+    "5beC28QAAAAJ:ns9cj8rnVeAC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Beatrix: Out-of-Distribution Generalization of Large EEG Model via Invariant Contrastive Fine-Tuning",
+        "pub_year": "2025"
+      },
+      "filled": false,
+      "author_pub_id": "5beC28QAAAAJ:ns9cj8rnVeAC",
+      "num_citations": 2,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=135437523717319033",
+      "cites_id": [
+        "135437523717319033"
+      ]
+    },
     "5beC28QAAAAJ:NMxIlDl6LWMC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -290,16 +290,16 @@
       ]
     }
   },
-  "citedby": 1140,
-  "citedby5y": 1140,
+  "citedby": 981,
+  "citedby5y": 981,
   "hindex": 10,
   "hindex5y": 10,
-  "i10index": 12,
-  "i10index5y": 12,
+  "i10index": 11,
+  "i10index5y": 11,
   "cites_per_year": {
-    "2024": 41,
-    "2025": 287,
-    "2026": 800
+    "2024": 25,
+    "2025": 230,
+    "2026": 715
   },
   "name": "Daoze ZHANG",
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=5beC28QAAAAJ&citpid=2",
@@ -311,5 +311,5 @@
   ],
   "email_domain": "@zju.edu.cn",
   "homepage": "https://daozezhang.github.io/",
-  "updated": "2026-12-31 17:00:40.862262"
+  "updated": "2027-01-01 11:39:51.656732"
 }
